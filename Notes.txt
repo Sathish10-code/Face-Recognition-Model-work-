@@ -1,0 +1,33 @@
+Install All the modules mentioned below
+
+pip install tk-tools
+pip install opencv-contrib-python
+pip install datetime
+pip install pytest-shutil
+pip install python-csv
+pip install numpy 
+pip install pillow
+pip install pandas
+pip install times
+
+
+with the help of opencv -- we use to get already trained model into our project
+
+Step 1: Install opencv library
+step 2 : download the face detection model from opencv2
+step 3 : turn on webcam or mobile into webcam
+step 4:  create while loop for video running
+step 5 : convert RGB to Gray 
+step 6 : Draw a Rectangle on Face 
+
+# this above line is used to call the function of CasCadeClassifier
+# this function is used to train the face model of already done in opencv
+# human face detection model is already done in opencv
+
+# this 0 is used to run default camero on system
+#check the webcamera is opened successfully
+# now we have to read the web_camera to read the frame 
+# we use "read()" function which tells two things 1. working status (recording or not) 2 . video recording 
+
+# this gray color is used to convert the video color into gray 
+# because it helps to identify the face easily
